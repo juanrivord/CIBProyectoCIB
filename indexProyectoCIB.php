@@ -1,17 +1,29 @@
+<?php
+/**
+ * Proyecto CIB - Indice de la asignatura.
+ *
+ * Indice de la asignatura Ciberseguridad con un apartado por unidad
+ * y enlaces a la documentacion de cada tema.
+ *
+ * @author Juan Rivera Ordóñez
+ * @since 06/10/2026
+ * @version Última revisión: 03/12/2026
+ */
+?>
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DWES. Juan Rivera Ordoñez</title>
+    <title>CIB. Juan Rivera Ordoñez</title>
     <link rel="stylesheet" href="./webroot/css/indice.css">
     <script src="./webroot/script/script.js"></script>
 </head>
 
 <body>
     <header id="inicio">
-            <img src="./webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
+        <img src="./webroot/images/logo.png" alt="Logo de I.E.S. Los Sauces" class="logo">
         <h1>PROYECTO CIB JUAN RIVERA ORDÓÑEZ</h1>
     </header>
 
@@ -52,7 +64,7 @@
     <footer>
         <address>
             <p>&copy; 2025-2026 <span><a href="../index.html">Juan Rivera Ordoñez</a></span>- I.E.S. Los Sauces</p>
-            <p><a href="https://github.com/juanrivord/JRODWESProyectoDWES"><img src="./webroot/images/github.png" alt="Imagen de github"></a></p>
+            <p><a href="https://github.com/juanrivord/CIBProyectoCIB"><img src="./webroot/images/github.png" alt="Imagen de github"></a></p>
         </address>
     </footer>
 </body>
